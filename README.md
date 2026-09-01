@@ -80,7 +80,7 @@ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 15px 0;
     text-align: center;
   }
-  .ecg-box svg, .eco-box img {
+  .ecg-box svg, .eco-box svg {
     width: 100%;
     max-width: 450px;
     height: auto;
@@ -247,7 +247,7 @@ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     },
     {
       title: "Etapa 2 (Questão 4/6): Ecocardiografia e Tamponamento Cardíaco",
-      scenario: "<b>Evolução Grave no Plantão:</b> Um segundo paciente chega com dispneia intensa, hipotensão, abafamento de bulhas e turgência jugular proeminente (Tríade de Beck). Você solicita imediatamente um Ecocardiograma Transtorácico de urgência.<br><br><b>Analise a imagem ecocardiográfica abaixo:</b><br><div class='eco-box'><img src='image_c73724.png' alt='Ecocardiograma - Derrame Pericárdico e Tamponamento'></div><br><b>Questão:</b> A imagem demonstra um enorme derrame pericárdico circunferencial (marcado como DP, medindo 65mm) com compressão das câmaras cardíacas direitas. Qual é o diagnóstico fisiopatológico e a conduta médica imediata obrigatória para este cenário?",
+      scenario: "<b>Evolução Grave no Plantão:</b> Um segundo paciente chega com dispneia intensa, hipotensão, abafamento de bulhas e turgência jugular proeminente (Tríade de Beck). Você solicita imediatamente um Ecocardiograma Transtorácico de urgência.<br><br><b>Analise a imagem ecocardiográfica abaixo:</b><br><div class='eco-box'><svg viewBox='0 0 450 320' xmlns='http://www.w3.org/2000/svg'><rect width='450' height='320' fill='#000'/><path d='M225,40 C340,40 410,120 410,210 C410,280 340,300 225,300 C110,300 40,280 40,210 C40,120 110,40 225,40 Z' fill='#111' stroke='#444' stroke-width='2'/><path d='M130,110 Q225,80 320,110 Q350,210 320,290 Q225,310 130,290 Q100,210 130,110 Z' fill='#020813' stroke='#00bcd4' stroke-width='3'/><text x='200' y='305' fill='#ffff00' font-family='sans-serif' font-size='15' font-weight='bold'>DP</text><text x='215' y='210' fill='#ffff00' font-family='sans-serif' font-size='16' font-weight='bold'>65mm</text><line x1='225' y1='140' x2='225' y2='290' stroke='#ffff00' stroke-width='2' stroke-dasharray='5'/><circle cx='225' cy='180' r='45' fill='#444' stroke='#888' stroke-width='1.5'/><text x='212' y='185' fill='#fff' font-family='sans-serif' font-size='15' font-weight='bold'>VE</text><path d='M160,150 Q190,130 200,180 Q170,200 160,150 Z' fill='#666' stroke='#aaa'/><text x='170' y='175' fill='#fff' font-family='sans-serif' font-size='13' font-weight='bold'>VD</text><text x='85' y='200' fill='#00bcd4' font-family='sans-serif' font-size='16' font-weight='bold'>DP</text><text x='340' y='200' fill='#00bcd4' font-family='sans-serif' font-size='16' font-weight='bold'>DP</text><circle cx='420' cy='30' r='12' fill='#0056b3'/><text x='416' y='35' fill='#fff' font-family='sans-serif' font-size='14' font-weight='bold'>P</text></svg></div><br><b>Questão:</b> A imagem demonstra um enorme derrame pericárdico circunferencial (marcado como DP, medindo 65mm) com compressão das câmaras cardíacas direitas. Qual é o diagnóstico fisiopatológico e a conduta médica imediata obrigatória para este cenário?",
       options: [
         { text: "A) Pericardite aguda simples; mantida apenas com repouso domiciliar e analgésicos comuns.", correct: false },
         { text: "B) Tamponamento cardíaco obstrutivo grave; exige pericardiocentese de alívio urgente para restaurar o enchimento diastólico.", correct: true },
