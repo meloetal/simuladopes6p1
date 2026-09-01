@@ -235,7 +235,24 @@ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     // ETAPA 2: Exames Complementares, Imagem e ECG (2 Questões)
     {
       title: "Etapa 2 (Questão 3/6): Eletrocardiografia Avançada",
-      scenario: "<b>Exames Complementares:</b> Para descartar sobreposição isquêmica e confirmar o envolvimento miocárdico/epicárdico difuso, você solicita um Eletrocardiograma (ECG).<br><br><b>Analise o traçado eletrocardiográfico abaixo:</b><br><div class='ecg-box'><svg viewBox='0 0 600 150' xmlns='http://www.w3.org/2000/svg'><defs><pattern id='grid' width='10' height='10' patternUnits='userSpaceOnUse'><path d='M 10 0 L 0 0 0 10' fill='none' stroke='#1a331a' stroke-width='0.5'/></pattern><pattern id='bigGrid' width='50' height='50' patternUnits='userSpaceOnUse'><rect width='50' height='50' fill='url(#grid)'/><path d='M 50 0 L 0 0 0 50' fill='none' stroke='#2e592e' stroke-width='1'/></pattern></defs><rect width='600' height='150' fill='url(#bigGrid)'/><polyline fill='none' stroke='#00ff00' stroke-width='2' points='0,75 40,75 50,68 60,75 70,110 85,25 95,35 110,75 140,75 180,75 190,68 200,75 210,110 225,25 235,35 250,75 280,75 320,75 330,68 340,75 350,110 365,25 375,35 390,75 420,75 460,75 470,68 480,75 490,110 505,25 515,35 530,75 560,75 600,75'/></svg></div><br>Qual é o diagnóstico eletrocardiográfico compatível com o traçado visualizado?",
+      scenario: "<b>Exames Complementares:</b> Para descartar sobreposição isquêmica e confirmar o envolvimento miocárdico/epicárdico difuso, você solicita um Eletrocardiograma (ECG).<br><br><b>Analise o traçado eletrocardiográfico abaixo:</b><br><div class='eco-box'>
+  <svg viewBox='0 0 500 320' xmlns='http://www.w3.org/2000/svg'>
+    <rect width='500' height='320' fill='#050505'/>
+    <path d='M250,20 L480,295 A320,320 0 0,1 20,295 Z' fill='#0b1329' stroke='#1e293b' stroke-width='2'/>
+    <path d='M250,75 A90,90 0 0,1 340,165 A90,90 0 0,1 250,255 A90,90 0 0,1 160,165 A90,90 0 0,1 250,75 Z' fill='#0284c7' opacity='0.75'/>
+    <circle cx='250' cy='165' r='55' fill='#1e293b' stroke='#64748b' stroke-width='2'/>
+    <ellipse cx='235' cy='165' rx='14' ry='22' fill='#020617'/>
+    <ellipse cx='268' cy='165' rx='14' ry='22' fill='#020617'/>
+    <text x='226' y='171' fill='#fff' font-size='12' font-weight='bold' font-family='sans-serif'>VE</text>
+    <text x='261' y='171' fill='#fff' font-size='12' font-weight='bold' font-family='sans-serif'>VD</text>
+    <text x='95' y='180' fill='#38bdf8' font-size='16' font-weight='bold' font-family='sans-serif'>DP</text>
+    <text x='375' y='180' fill='#38bdf8' font-size='16' font-weight='bold' font-family='sans-serif'>DP</text>
+    <text x='215' y='285' fill='#facc15' font-size='15' font-weight='bold' font-family='sans-serif'>65mm</text>
+    <line x1='250' y1='255' x2='250' y2='310' stroke='#facc15' stroke-dasharray='4,4' stroke-width='3'/>
+    <circle cx='250' cy='255' r='4' fill='#facc15'/>
+    <circle cx='250' cy='310' r='4' fill='#facc15'/>
+  </svg>
+</div><br>Qual é o diagnóstico eletrocardiográfico compatível com o traçado visualizado?",
       options: [
         { text: "A) Infradesnivelamento de ST localizado em parede inferior com ondas Q profundas.", correct: false },
         { text: "B) Supradesnivelamento difuso e côncavo do segmento ST associado a infradesnivelamento do intervalo PR.", correct: true },
