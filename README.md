@@ -80,7 +80,7 @@ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 15px 0;
     text-align: center;
   }
-  .ecg-box svg, .eco-box svg {
+  .ecg-box svg, .eco-box img {
     width: 100%;
     max-width: 450px;
     height: auto;
@@ -235,24 +235,7 @@ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     // ETAPA 2: Exames Complementares, Imagem e ECG (2 Questões)
     {
       title: "Etapa 2 (Questão 3/6): Eletrocardiografia Avançada",
-      scenario: "<b>Exames Complementares:</b> Para descartar sobreposição isquêmica e confirmar o envolvimento miocárdico/epicárdico difuso, você solicita um Eletrocardiograma (ECG).<br><br><b>Analise o traçado eletrocardiográfico abaixo:</b><br><div class='eco-box'>
-  <svg viewBox='0 0 500 320' xmlns='http://www.w3.org/2000/svg'>
-    <rect width='500' height='320' fill='#050505'/>
-    <path d='M250,20 L480,295 A320,320 0 0,1 20,295 Z' fill='#0b1329' stroke='#1e293b' stroke-width='2'/>
-    <path d='M250,75 A90,90 0 0,1 340,165 A90,90 0 0,1 250,255 A90,90 0 0,1 160,165 A90,90 0 0,1 250,75 Z' fill='#0284c7' opacity='0.75'/>
-    <circle cx='250' cy='165' r='55' fill='#1e293b' stroke='#64748b' stroke-width='2'/>
-    <ellipse cx='235' cy='165' rx='14' ry='22' fill='#020617'/>
-    <ellipse cx='268' cy='165' rx='14' ry='22' fill='#020617'/>
-    <text x='226' y='171' fill='#fff' font-size='12' font-weight='bold' font-family='sans-serif'>VE</text>
-    <text x='261' y='171' fill='#fff' font-size='12' font-weight='bold' font-family='sans-serif'>VD</text>
-    <text x='95' y='180' fill='#38bdf8' font-size='16' font-weight='bold' font-family='sans-serif'>DP</text>
-    <text x='375' y='180' fill='#38bdf8' font-size='16' font-weight='bold' font-family='sans-serif'>DP</text>
-    <text x='215' y='285' fill='#facc15' font-size='15' font-weight='bold' font-family='sans-serif'>65mm</text>
-    <line x1='250' y1='255' x2='250' y2='310' stroke='#facc15' stroke-dasharray='4,4' stroke-width='3'/>
-    <circle cx='250' cy='255' r='4' fill='#facc15'/>
-    <circle cx='250' cy='310' r='4' fill='#facc15'/>
-  </svg>
-</div><br>Qual é o diagnóstico eletrocardiográfico compatível com o traçado visualizado?",
+      scenario: "<b>Exames Complementares:</b> Para descartar sobreposição isquêmica e confirmar o envolvimento miocárdico/epicárdico difuso, você solicita um Eletrocardiograma (ECG).<br><br><b>Analise o traçado eletrocardiográfico abaixo:</b><br><div class='ecg-box'><svg viewBox='0 0 600 150' xmlns='http://www.w3.org/2000/svg'><defs><pattern id='grid' width='10' height='10' patternUnits='userSpaceOnUse'><path d='M 10 0 L 0 0 0 10' fill='none' stroke='#1a331a' stroke-width='0.5'/></pattern><pattern id='bigGrid' width='50' height='50' patternUnits='userSpaceOnUse'><rect width='50' height='50' fill='url(#grid)'/><path d='M 50 0 L 0 0 0 50' fill='none' stroke='#2e592e' stroke-width='1'/></pattern></defs><rect width='600' height='150' fill='url(#bigGrid)'/><polyline fill='none' stroke='#00ff00' stroke-width='2' points='0,75 40,75 50,68 60,75 70,110 85,25 95,35 110,75 140,75 180,75 190,68 200,75 210,110 225,25 235,35 250,75 280,75 320,75 330,68 340,75 350,110 365,25 375,35 390,75 420,75 460,75 470,68 480,75 490,110 505,25 515,35 530,75 560,75 600,75'/></svg></div><br>Qual é o diagnóstico eletrocardiográfico compatível com o traçado visualizado?",
       options: [
         { text: "A) Infradesnivelamento de ST localizado em parede inferior com ondas Q profundas.", correct: false },
         { text: "B) Supradesnivelamento difuso e côncavo do segmento ST associado a infradesnivelamento do intervalo PR.", correct: true },
@@ -264,7 +247,31 @@ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     },
     {
       title: "Etapa 2 (Questão 4/6): Ecocardiografia e Tamponamento Cardíaco",
-      scenario: "<b>Evolução Grave no Plantão:</b> Um segundo paciente chega com dispneia intensa, hipotensão, abafamento de bulhas e turgência jugular proeminente (Tríade de Beck). Você solicita imediatamente um Ecocardiograma Transtorácico de urgência.<br><br><b>Analise a imagem ecocardiográfica abaixo:</b><br><div class='eco-box'><svg viewBox='0 0 450 320' xmlns='http://www.w3.org/2000/svg'><rect width='450' height='320' fill='#000'/><path d='M225,40 C340,40 410,120 410,210 C410,280 340,300 225,300 C110,300 40,280 40,210 C40,120 110,40 225,40 Z' fill='#111' stroke='#444' stroke-width='2'/><path d='M130,110 Q225,80 320,110 Q350,210 320,290 Q225,310 130,290 Q100,210 130,110 Z' fill='#020813' stroke='#00bcd4' stroke-width='3'/><text x='200' y='305' fill='#ffff00' font-family='sans-serif' font-size='15' font-weight='bold'>DP</text><text x='215' y='210' fill='#ffff00' font-family='sans-serif' font-size='16' font-weight='bold'>65mm</text><line x1='225' y1='140' x2='225' y2='290' stroke='#ffff00' stroke-width='2' stroke-dasharray='5'/><circle cx='225' cy='180' r='45' fill='#444' stroke='#888' stroke-width='1.5'/><text x='212' y='185' fill='#fff' font-family='sans-serif' font-size='15' font-weight='bold'>VE</text><path d='M160,150 Q190,130 200,180 Q170,200 160,150 Z' fill='#666' stroke='#aaa'/><text x='170' y='175' fill='#fff' font-family='sans-serif' font-size='13' font-weight='bold'>VD</text><text x='85' y='200' fill='#00bcd4' font-family='sans-serif' font-size='16' font-weight='bold'>DP</text><text x='340' y='200' fill='#00bcd4' font-family='sans-serif' font-size='16' font-weight='bold'>DP</text><circle cx='420' cy='30' r='12' fill='#0056b3'/><text x='416' y='35' fill='#fff' font-family='sans-serif' font-size='14' font-weight='bold'>P</text></svg></div><br><b>Questão:</b> A imagem demonstra um enorme derrame pericárdico circunferencial (marcado como DP, medindo 65mm) com compressão das câmaras cardíacas direitas. Qual é o diagnóstico fisiopatológico e a conduta médica imediata obrigatória para este cenário?",
+      scenario: "<b>Evolução Grave no Plantão:</b> Um segundo paciente chega com dispneia intensa, hipotensão, abafamento de bulhas e turgência jugular proeminente (Tríade de Beck). Você solicita imediatamente um Ecocardiograma Transtorácico de urgência.<br><br><b>Analise a imagem ecocardiográfica abaixo:</b><br><div class='eco-box'><svg viewBox='0 0 500 500' xmlns='http://www.w3.org/2000/svg'><!-- Fundo Preto --><rect width='500' height='500' fill='#000000'/>
+    <!-- Janela do Ultrassom (Cone Acústico) -->
+    <path d='M250,20 L480,450 A450,450 0 0,1 20,450 Z' fill='#080808' stroke='#222' stroke-width='2'/>
+    <!-- Tecido Cardíaco (Miocárdio) -->
+    <path d='M140,220 C140,120 360,120 360,220 C360,320 140,320 140,220 Z' fill='#4a4a4a' filter='blur(1px)'/>
+    <circle cx='250' cy='220' r='55' fill='none' stroke='#888' stroke-width='25' opacity='0.6'/>
+    <!-- Ventrículo Esquerdo (VE) -->
+    <circle cx='250' cy='220' r='25' fill='#000'/>
+    <text x='235' y='225' fill='#ffffff' font-size='16' font-weight='bold' font-family='sans-serif'>VE</text>
+    <!-- Ventrículo Direito (VD) Colapsado -->
+    <path d='M150,180 Q190,140 220,165 Q180,185 165,220 Q140,195 150,180 Z' fill='#000'/>
+    <text x='160' y='170' fill='#ffffff' font-size='16' font-weight='bold' font-family='sans-serif'>VD</text>
+    <!-- Rótulos de Derrame Pericárdico (DP) -->
+    <text x='100' y='240' fill='#ffffff' font-size='22' font-weight='bold' font-family='sans-serif'>DP</text>
+    <text x='170' y='380' fill='#ffffff' font-size='28' font-weight='bold' font-family='sans-serif'>DP</text>
+    <!-- Eixo de Medição -->
+    <line x1='250' y1='20' x2='250' y2='290' stroke='#cccccc' stroke-dasharray='5,5' stroke-width='2'/>
+    <line x1='250' y1='290' x2='250' y2='440' stroke='#ffff00' stroke-dasharray='5,5' stroke-width='3'/>
+    <text x='265' y='410' fill='#ffff00' font-size='16' font-weight='bold' font-family='sans-serif'>65mm</text>
+
+    <!-- Marcador da Sonda (Probe) -->
+    <circle cx='290' cy='30' r='12' fill='#3b5998'/>
+    <text x='284' y='35' fill='#ffffff' font-size='14' font-weight='bold' font-family='sans-serif'>P</text>
+  </svg>
+</div><br><b>Questão:</b> A imagem demonstra um enorme derrame pericárdico circunferencial (marcado como DP, medindo 65mm) com compressão das câmaras cardíacas direitas. Qual é o diagnóstico fisiopatológico e a conduta médica imediata obrigatória para este cenário?",
       options: [
         { text: "A) Pericardite aguda simples; mantida apenas com repouso domiciliar e analgésicos comuns.", correct: false },
         { text: "B) Tamponamento cardíaco obstrutivo grave; exige pericardiocentese de alívio urgente para restaurar o enchimento diastólico.", correct: true },
