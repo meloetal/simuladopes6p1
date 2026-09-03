@@ -80,7 +80,7 @@
     margin: 15px 0;
     text-align: center;
   }
-  .ecg-box svg, .eco-box svg {
+  .ecg-box svg, .eco-box img {
     width: 100%;
     max-width: 450px;
     height: auto;
@@ -259,7 +259,7 @@
     },
     {
       title: "Questão 9/17: Imagem em Tamponamento (Ecocardiograma)",
-      scenario: "Você solicita um Ecocardiograma transtorácico de emergência para o paciente com hipotensão e pulso paradoxal. A imagem em eixo paraesternal revela achados ecocardiográficos determinantes de tamponamento obstrutivo. \n\n<div class='eco-box'><svg viewBox='0 0 500 500' xmlns='http://www.w3.org/2000/svg'><rect width='500' height='500' fill='#000000'/><path d='M250,20 L480,450 A450,450 0 0,1 20,450 Z' fill='#080808' stroke='#222' stroke-width='2'/><path d='M140,220 C140,120 360,120 360,220 C360,320 140,320 140,220 Z' fill='#4a4a4a' filter='blur(1px)'/><circle cx='250' cy='220' r='55' fill='none' stroke='#888' stroke-width='25' opacity='0.6'/><circle cx='250' cy='220' r='25' fill='#000'/><text x='235' y='225' fill='#ffffff' font-size='16' font-weight='bold' font-family='sans-serif'>VE</text><path d='M150,180 Q190,140 220,165 Q180,185 165,220 Q140,195 150,180 Z' fill='#000'/><text x='160' y='170' fill='#ffffff' font-size='16' font-weight='bold' font-family='sans-serif'>VD</text><text x='100' y='240' fill='#ffffff' font-size='22' font-weight='bold' font-family='sans-serif'>DP</text><text x='170' y='380' fill='#ffffff' font-size='28' font-weight='bold' font-family='sans-serif'>DP</text><line x1='250' y1='20' x2='250' y2='290' stroke='#cccccc' stroke-dasharray='5,5' stroke-width='2'/><line x1='250' y1='290' x2='250' y2='440' stroke='#ffff00' stroke-dasharray='5,5' stroke-width='3'/><text x='265' y='410' fill='#ffff00' font-size='16' font-weight='bold' font-family='sans-serif'>65mm</text></svg></div>\n\nQuais são os principais achados ecocardiográficos que CONFIRMAM o componente restritivo (tamponamento) além do simples acúmulo de líquido?",
+      scenario: "Você solicita um Ecocardiograma transtorácico de emergência para o paciente com hipotensão e pulso paradoxal. A imagem ecocardiográfica revela achados determinantes de tamponamento obstrutivo.<br><br><div class='eco-box'><img src='https://raw.githubusercontent.com/meloetal/simuladopes6p1/b41e71d6046930f7e2b24f8549ce8459fe86401d/Echocardiogram-showing-pericardial-effusion.jpg' alt='Ecocardiograma - Derrame Pericárdico e Tamponamento'></div><br>Quais são os principais achados ecocardiográficos que CONFIRMAM o componente restritivo (tamponamento) além do simples acúmulo de líquido?",
       options: [
         { text: "A) Derrame pericárdico circunferencial volumoso acompanhado de colapso diastólico do ventrículo direito (e/ou átrio direito) e veia cava inferior pletórica (sem variação respiratória).", correct: true },
         { text: "B) Espessamento severo e calcificação do pericárdio sem acúmulo de líquido, com regurgitação aórtica maciça.", correct: false },
@@ -468,3 +468,4 @@
 </script>
 </body>
 </html>
+
